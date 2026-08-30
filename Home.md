@@ -38,7 +38,7 @@ This addon is built specifically for EllesmereUI’s HoverCast system. **Clique 
 
 ## Getting Started
 
-1. [[Install the addon]()](Installation).
+1. [[Install the addon](https://github.com/BariBuilds/EllesmereUIHoverCastCheatsheet/wiki/Setup-&-User-Guide)](Installation).
 2. Log in and make sure EllesmereUI HoverCast is enabled.
 3. The cheatsheet should automatically display your existing bindings.
 4. Unlock the frame to move it or rearrange your bindings.
